@@ -4,7 +4,7 @@ TrustLink is a Computer Networks mini project developed using Cisco Packet Trace
 
 ## Network topology
 
-![TrustLink network topology](screenshots/topology.png)
+![TrustLink network topology](topology.png)
 
 The Head Office connects directly to Branch A and Branch B. Branch C connects through Branch A.
 
@@ -35,11 +35,11 @@ The project report documents the following verification results:
 
 | Test | Screenshot |
 |---|---|
-| Connectivity | [View](screenshots/connectivity.png) |
-| Access control | [View](screenshots/access-control.png) |
-| Branch C DHCP allocation | [View](screenshots/dhcp.png) |
-| Banking web server | [View](screenshots/web-server.png) |
-| SSH verification | [View](screenshots/ssh.png) |
+| Connectivity | [View](connectivity.png) |
+| Access control | [View](access-control.png) |
+| Branch C DHCP allocation | [View](dhcp.png) |
+| Banking web server | [View](web-server.png) |
+| SSH verification | [View](ssh.png) |
 
 Branch C clients received 192.168.31.21 and 192.168.32.21. Branch Finance connectivity to the HQ banking server was tested successfully. The server uses HTTP, not HTTPS.
 
